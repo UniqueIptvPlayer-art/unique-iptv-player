@@ -1,0 +1,8 @@
+# Unique IPTV Player — web oficial
+# Sitio estático. No hay rutas privadas que ocultar.
+
+User-agent: *
+Allow: /
+
+# Cuando tengas dominio propio, añade la línea del sitemap si creas sitemap.xml:
+# Sitemap: https://uniqueiptvplayer-art.github.io/unique-iptv-player/sitemap.xml
