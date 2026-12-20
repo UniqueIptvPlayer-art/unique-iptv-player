@@ -79,7 +79,7 @@ La web ya está publicada. Para subir estos cambios **sin romper la web español
 - **Repo:** `https://github.com/UniqueIptvPlayer-art/unique-iptv-player`
 - **Web (ES):** `https://uniqueiptvplayer-art.github.io/unique-iptv-player/`
 - **Web (EN):** `https://uniqueiptvplayer-art.github.io/unique-iptv-player/en/`
-- **Email de soporte:** `juandelo@hotmail.es`
+- **Email de soporte:** `juanfrandelo@hotmail.es`
 
 ## Antes de publicar: pendientes (sustituir)
 
