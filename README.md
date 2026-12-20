@@ -18,7 +18,7 @@ Cada página tiene un selector de idioma arriba (English | Español) para cambia
 | Archivo | Página |
 |---|---|
 | `index.html` | Inicio: qué es la app, funciones, aviso “no incluye contenido”, prueba y precio. |
-| `descargar.html` | Descarga (Amazon/GitHub), requisitos, instalación del APK y activación Pro. |
+| `descargar.html` | Descarga (GitHub), requisitos, instalación del APK y activación Pro. |
 | `privacidad.html` | Política de privacidad publicable. |
 | `soporte.html` | Contacto y preguntas frecuentes. |
 | `aviso-legal.html` | Disclaimer IPTV y condiciones de uso. |
@@ -87,7 +87,6 @@ Estos placeholders siguen pendientes (no inventar):
 
 | Placeholder | Dónde aparece | Qué poner |
 |---|---|---|
-| `[URL_AMAZON]` | `descargar.html`, `en/download.html` | Enlace real a la ficha de Amazon Appstore (pendiente). |
 | `[URL_PAGO]` | `descargar.html`, `privacidad.html`, `aviso-legal.html` y sus equivalentes en `en/` | Página/proceso real de pago para la licencia del APK (pendiente). |
 | `[FECHA_DE_PUBLICACIÓN]` | `privacidad.html`, `aviso-legal.html` y sus equivalentes en `en/` | Fecha real de publicación. |
 
@@ -95,7 +94,7 @@ Comprobación:
 
 ```bash
 cd web
-grep -RIn "\[URL_AMAZON\]\|\[URL_PAGO\]\|\[FECHA_DE_PUBLICACIÓN\]" .
+grep -RIn "\[URL_PAGO\]\|\[FECHA_DE_PUBLICACIÓN\]" .
 ``` 
 
 ## Comprobar en local

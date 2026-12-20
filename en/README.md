@@ -17,5 +17,5 @@ This folder (`/en/`) is the **English version** of the static website for Unique
 
 Notes:
 - No channels, playlists, content, or subscriptions are included.
-- Do not invent payment or Amazon URLs; keep placeholders pending until the real links exist.
+- Do not invent payment URLs; keep placeholders pending until the real links exist.
 - Contact: `juandelo@hotmail.es`
