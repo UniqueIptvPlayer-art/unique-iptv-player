@@ -1,7 +1,7 @@
 # Unique TV Player - official website
 
 Static site (English) published with GitHub Pages:
-https://uniqueiptvplayer-art.github.io/unique-iptv-player/
+https://uniqueiptvplayer-art.github.io/unique-tv-player/
 
 Files:
 - index.html, download.html, support.html, privacy.html, legal-notice.html, 404.html
