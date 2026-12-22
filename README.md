@@ -21,7 +21,7 @@ favorites, profiles, parental controls and more.
 - 🎨 Clean, modern design
 - 🔒 Your data stays on your device
 
-**7-day free trial.** Then Pro once: **€19.99, forever.** No subscriptions.
+**48-hour free trial.** Then Pro once: **€19.99, forever.** No subscriptions.
 
 [Website](https://uniqueiptvplayer-art.github.io/unique-tv-player/) ·
 [Download APK](https://github.com/UniqueIptvPlayer-art/unique-tv-player/releases/latest/download/Unique-TV-Player.apk) ·
