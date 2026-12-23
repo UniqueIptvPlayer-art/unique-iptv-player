@@ -1073,9 +1073,12 @@ tr:last-child td {
   transform: translateY(-2px);
 }
 
-.video-card img {
+.video-card img,
+.video-card video {
   width: 100%;
   display: block;
+  border-radius: 12px 12px 0 0;
+  background: #000;
 }
 
 .video-note {
