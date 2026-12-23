@@ -319,6 +319,12 @@ strong {
   box-shadow: var(--shadow);
 }
 
+.preview img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
 .preview-screen {
   border-radius: 14px;
   background:
