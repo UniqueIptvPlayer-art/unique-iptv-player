@@ -1057,3 +1057,30 @@ tr:last-child td {
   font-size: 0.92rem;
   color: var(--muted);
 }
+
+/* --- Vídeo de YouTube (enlace, sin incrustar) --- */
+.video-card {
+  display: block;
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.video-card:hover {
+  border-color: rgba(227, 194, 90, 0.55);
+  transform: translateY(-2px);
+}
+
+.video-card img {
+  width: 100%;
+  display: block;
+}
+
+.video-note {
+  display: block;
+  padding: 10px 14px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
